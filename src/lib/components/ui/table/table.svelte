@@ -15,3 +15,4 @@
 		{@render children?.()}
 	</table>
 </div>
+

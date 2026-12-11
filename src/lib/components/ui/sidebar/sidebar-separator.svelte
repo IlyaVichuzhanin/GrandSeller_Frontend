@@ -17,3 +17,4 @@
 	class={cn("bg-sidebar-border mx-2 w-auto", className)}
 	{...restProps}
 />
+

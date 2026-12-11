@@ -5,3 +5,4 @@
 </script>
 
 <DialogPrimitive.Root bind:open {...restProps} />
+

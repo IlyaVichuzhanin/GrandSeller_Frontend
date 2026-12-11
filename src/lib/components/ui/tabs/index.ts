@@ -16,3 +16,4 @@ export {
 	List as TabsList,
 	Trigger as TabsTrigger,
 };
+

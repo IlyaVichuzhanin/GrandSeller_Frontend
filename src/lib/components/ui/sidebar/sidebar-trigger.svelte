@@ -35,3 +35,4 @@
 	<HugeiconsIcon icon={SidebarLeftIcon} strokeWidth={2} class="cn-rtl-flip" />
 	<span class="sr-only">Toggle Sidebar</span>
 </Button>
+

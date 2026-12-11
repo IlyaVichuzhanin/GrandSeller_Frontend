@@ -5,3 +5,4 @@
 </script>
 
 <DropdownMenuPrimitive.Sub bind:open {...restProps} />
+

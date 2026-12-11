@@ -38,3 +38,4 @@
 	class={cn(tabsListVariants({ variant }), className)}
 	{...restProps}
 />
+

@@ -17,3 +17,4 @@
 	class={cn("gap-2 group/tabs flex data-horizontal:flex-col", className)}
 	{...restProps}
 />
+

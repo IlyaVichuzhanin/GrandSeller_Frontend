@@ -9,3 +9,4 @@
 </script>
 
 <SelectPrimitive.Root bind:open bind:value={value as never} {...restProps} />
+

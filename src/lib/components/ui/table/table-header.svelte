@@ -18,3 +18,4 @@
 >
 	{@render children?.()}
 </thead>
+

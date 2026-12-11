@@ -2,6 +2,8 @@
 @import "tw-animate-css";
 @import "shadcn-svelte/tailwind.css";
 @import "@fontsource-variable/inter";
+@import "flowbite/src/themes/default";
+
 
 @custom-variant dark (&:is(.dark *));
 

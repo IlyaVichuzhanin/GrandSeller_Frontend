@@ -28,3 +28,4 @@
 	{@render children?.()}
 	<HugeiconsIcon icon={ArrowRight01Icon} strokeWidth={2} class="cn-rtl-flip ml-auto" />
 </DropdownMenuPrimitive.SubTrigger>
+
